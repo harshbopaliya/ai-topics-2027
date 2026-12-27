@@ -1,6 +1,6 @@
 # VedAI research notes site
 
-By Harsh Bopaliya: [GitHub](https://github.com/harshbopaliya), [LinkedIn](https://www.linkedin.com/in/harshbopaliya)
+By Harsh Bopaliya: [GitHub](https://github.com/harshbopaliya), [LinkedIn](https://www.linkedin.com/in/harshbopaliya2003/)
 
 Static site, no build step. Open `index.html` to view it.
 
