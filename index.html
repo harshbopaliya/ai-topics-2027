@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>12 AI Topics for 2027 | VedAI Research Notes by Harsh Bopaliya</title>
+<meta name="author" content="Harsh Bopaliya">
+<meta name="description" content="Twelve AI research topics to study for 2027, each with a small demo to play with, a plain explanation, a paper to start with and a project.">
+<meta name="theme-color" content="#8fc6ff">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Darker+Grotesque:wght@700;800;900&family=Figtree:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#topics">Skip to the topics</a>
+
+<div class="hero" id="top">
+  <canvas id="field" aria-hidden="true"></canvas>
+  <header class="wrap site-header">
+    <a class="brand" href="#top" translate="no">VedAI Notes <span>by Harsh Bopaliya</span></a>
+    <nav aria-label="Page sections">
+      <a href="#topics">12 topics</a>
+      <a href="#papers">Papers</a>
+      <a href="#start">Where to start</a>
+      <a href="#research">My research</a>
+      <button type="button" id="theme" class="quiet">Dark mode</button>
+    </nav>
+  </header>
+  <div class="wrap hero-copy">
+    <h1>12 AI topics worth studying for 2027</h1>
+    <p class="lede">For each one: what it is, why it matters, a paper to read first, something small to build, and a demo to play with now.</p>
+    <p class="profile"><span>Written by <b translate="no">Harsh Bopaliya</b></span>
+      <a href="https://github.com/harshbopaliya" target="_blank" rel="me noopener">GitHub<span class="sr-only"> (opens in a new tab)</span></a>
+      <a href="https://www.linkedin.com/in/harshbopaliya" target="_blank" rel="me noopener">LinkedIn<span class="sr-only"> (opens in a new tab)</span></a>
+    </p>
+  </div>
+  <div class="wrap hero-controls">
+    <p><b>This background is a real neural network, learning as you watch.</b> Click anywhere to add a point and it redraws its map. <span id="net-status"></span></p>
+    <div class="row">
+      <fieldset class="segmented">
+        <legend class="sr-only">Colour of the point you add</legend>
+        <label><input type="radio" name="kind" value="1" checked><span><i class="pt square"></i>Orange</span></label>
+        <label><input type="radio" name="kind" value="0"><span><i class="pt round"></i>Blue</span></label>
+      </fieldset>
+      <button type="button" id="net-new">New points</button>
+      <button type="button" id="net-pause">Pause learning</button>
+    </div>
+  </div>
+</div>
+
+<main>
+  <section id="topics" class="wrap" aria-labelledby="topics-title">
+    <div class="section-head">
+      <h2 id="topics-title">Pick a topic and play with it</h2>
+      <div class="progress">
+        <p id="progress-text"></p>
+        <progress id="progress" value="0" max="12" aria-labelledby="progress-text"></progress>
+      </div>
+    </div>
+    <noscript><p>The topics and demos need JavaScript. Turn it on to read them.</p></noscript>
+    <div class="studio">
+      <div class="picker">
+        <form id="filter" role="search">
+          <label for="search">Filter topics</label>
+          <input id="search" name="q" type="search" placeholder="Try memory or robot…" autocomplete="off">
+        </form>
+        <p id="count" class="sr-only" role="status"></p>
+        <ul id="list"></ul>
+        <div id="empty" hidden>
+          <p>No topic matches that filter. Try a broader word such as “model”.</p>
+          <button type="button" id="clear">Show all topics</button>
+        </div>
+        <button type="button" id="surprise">Pick one for me</button>
+      </div>
+      <div>
+        <article id="exhibit" aria-labelledby="exhibit-title"></article>
+        <div id="deeper"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="paths" class="wrap" aria-labelledby="paths-title">
+    <h2 id="paths-title">Which topic suits you?</h2>
+    <ul id="path-list"></ul>
+  </section>
+
+  <section id="papers" aria-labelledby="papers-title">
+    <div class="wrap">
+      <h2 id="papers-title">The papers, oldest to newest</h2>
+      <p class="intro">One starting paper per topic. Choose a paper to open its topic above.</p>
+    </div>
+    <ol id="timeline" tabindex="0" aria-label="Papers by year"></ol>
+  </section>
+
+  <section id="start" class="wrap" aria-labelledby="start-title">
+    <h2 id="start-title">Where to start</h2>
+    <ol class="steps">
+      <li><b>Basics first:</b> be able to train a small transformer in PyTorch.</li>
+      <li><b>Pick one topic</b> and read its paper twice: once for the idea, once for the experiments.</li>
+      <li><b>Reproduce one small result</b> before changing anything.</li>
+      <li><b>Compare fairly:</b> same data, similar size, similar compute, several random seeds.</li>
+    </ol>
+    <div class="basics">
+      <h3>Learn the basics for free</h3>
+      <ul id="basics-list"></ul>
+    </div>
+  </section>
+</main>
+
+<div class="closing">
+  <section id="research" class="wrap" aria-labelledby="research-title">
+    <h2 id="research-title">My research</h2>
+    <div>
+      <div id="notes"></div>
+      <p class="profile"><span>Follow the work by <b translate="no">Harsh Bopaliya</b></span>
+        <a href="https://github.com/harshbopaliya" target="_blank" rel="me noopener">GitHub<span class="sr-only"> (opens in a new tab)</span></a>
+        <a href="https://www.linkedin.com/in/harshbopaliya" target="_blank" rel="me noopener">LinkedIn<span class="sr-only"> (opens in a new tab)</span></a>
+      </p>
+    </div>
+  </section>
+  <footer class="wrap">Written by <span translate="no">Harsh Bopaliya</span> for personal study. The demos are simplified toys. Check each linked paper for the exact claims.</footer>
+</div>
+<script src="content.js"></script>
+<script src="guide.js"></script>
+<script src="figures.js"></script>
+<script src="network.js"></script>
+<script src="demos.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
